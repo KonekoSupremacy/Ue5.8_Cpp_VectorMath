@@ -21,10 +21,11 @@ public class VectorMath : ModuleRules
 			"Slate"
 		});
 
-		PrivateDependencyModuleNames.AddRange(new string[] { });
+		PrivateDependencyModuleNames.AddRange(new string[] { "SlateCore" });
 
 		PublicIncludePaths.AddRange(new string[] {
 			"VectorMath",
+			"VectorMath/VectorMathDemos",
 			"VectorMath/Variant_Platforming",
 			"VectorMath/Variant_Platforming/Animation",
 			"VectorMath/Variant_Combat",
