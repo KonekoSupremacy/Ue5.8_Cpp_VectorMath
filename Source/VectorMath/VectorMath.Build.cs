@@ -25,7 +25,8 @@ public class VectorMath : ModuleRules
 
 		PublicIncludePaths.AddRange(new string[] {
 			"VectorMath",
-			"VectorMath/VectorMathDemos",
+			"VectorMath/VectorMathDemos/Framework",
+			"VectorMath/VectorMathDemos/DotProduct",
 			"VectorMath/Variant_Platforming",
 			"VectorMath/Variant_Platforming/Animation",
 			"VectorMath/Variant_Combat",
